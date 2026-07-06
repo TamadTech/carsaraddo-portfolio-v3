@@ -98,6 +98,8 @@
   .nav-links{display:flex;gap:28px;align-items:center}
   .nav-links a{font-size:.82rem;color:var(--muted);transition:color .25s}
   .nav-links a:hover{color:var(--ink)}
+  .nav-links a.pb{color:var(--accent);font-weight:500}
+  .nav-links a.pb:hover{color:var(--accent-bright)}
   .nav-cta{font-family:"IBM Plex Mono",monospace;font-size:.74rem;letter-spacing:.05em;border:1px solid var(--line-2);padding:9px 16px;border-radius:30px;color:var(--ink);transition:all .3s var(--ease)}
   .nav-cta:hover{border-color:var(--brand);color:var(--brand)}
   @media(max-width:780px){.nav-links{display:none}}
@@ -146,6 +148,7 @@
     .status .live{margin-top:4px;flex:0 0 auto}
     .role-line{overflow-wrap:anywhere}
   }
+  @media(max-width:480px){.sm-hide{display:none}}
   @media(max-width:400px){
     .board-head{flex-wrap:wrap;gap:8px}
     .board-title{font-size:.6rem;letter-spacing:.08em}
@@ -227,7 +230,8 @@
   .ventures .section-head{display:flex;align-items:flex-end;justify-content:space-between;gap:24px;max-width:none;flex-wrap:wrap}
   .ventures .section-head h2{font-size:clamp(1.6rem,3.4vw,2.3rem)}
   .v-note{font-family:"IBM Plex Mono";font-size:.78rem;color:var(--muted);max-width:30ch;text-align:right;line-height:1.5}
-  .vstrip{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+  .vstrip{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+  @media(max-width:1000px){.vstrip{grid-template-columns:repeat(2,1fr)}}
   .vcard{background:var(--paper-2);padding:22px 22px 20px;border:1px solid var(--line);border-radius:12px;transition:transform .3s var(--ease),border-color .3s var(--ease),box-shadow .3s var(--ease)}
   .vcard:hover{border-color:var(--line-2);transform:translateY(-3px);box-shadow:var(--sh-sm)}
   .vcard .vtop{display:flex;align-items:center;justify-content:space-between;margin-bottom:10px;gap:10px}
@@ -271,7 +275,7 @@
   .nav-toggle.open span:nth-child(1){transform:translateY(7px) rotate(45deg)}
   .nav-toggle.open span:nth-child(2){opacity:0}
   .nav-toggle.open span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
-  .mobile-menu{position:fixed;top:0;left:0;right:0;z-index:45;background:rgba(244,246,249,.98);backdrop-filter:blur(14px);border-bottom:1px solid var(--line);padding:84px 28px 26px;display:flex;flex-direction:column;gap:2px;transform:translateY(-115%);visibility:hidden;transition:transform .42s var(--ease),visibility .42s;box-shadow:var(--sh)}
+  .mobile-menu{position:fixed;inset:0;overflow-y:auto;z-index:45;background:rgba(244,246,249,.98);backdrop-filter:blur(14px);border-bottom:1px solid var(--line);padding:84px 28px 26px;display:flex;flex-direction:column;gap:2px;transform:translateY(-115%);visibility:hidden;transition:transform .42s var(--ease),visibility .42s;box-shadow:var(--sh)}
   .mobile-menu.open{transform:translateY(0);visibility:visible}
   .mobile-menu a{font-family:"Space Grotesk";font-weight:500;font-size:1.18rem;color:var(--ink);padding:14px 2px;border-bottom:1px solid var(--line)}
   .mobile-menu a:active{color:var(--brand)}
@@ -309,7 +313,7 @@
     <a href="#career">Career</a>
     <a href="#skills">Capabilities</a>
     <a href="#ventures">Ventures</a>
-    <a href="/playbook/">Playbook</a>
+    <a href="/playbook/" class="pb">Playbook</a>
     <a href="#contact" class="nav-cta">Get in touch &#8599;</a>
   </div>
   <button id="navToggle" class="nav-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="mobileMenu"><span></span><span></span><span></span></button>
@@ -333,13 +337,14 @@
         <div>
           <div class="who">
             <span class="avatar"><img src="carsar.jpg" alt="Carsar Addo" width="400" height="400" onerror="this.style.display='none';this.nextElementSibling.style.display='flex';"><span class="avatar-fb" style="display:none">CA</span></span>
-            <span class="status"><span class="live"></span> Award Winning Senior AI Project Manager · Minneapolis, MN</span>
+            <span class="status"><span class="live"></span> Award Winning <span class="sm-hide">Senior </span>AI Project Manager<span class="sm-hide"> · Minneapolis, MN</span></span>
           </div>
           <h1>Carsar Addo<br><span class="l2">orchestrates the complex programs.</span></h1>
           <div class="role-line">MSc · PMP · CSM · Oracle Cloud Infrastructure</div>
           <p class="lede">Twelve years turning ambiguous, cross-functional, high-stakes initiatives into shipped systems, across healthcare IT, cloud, and AI. The operator who holds the whole dependency map in their head and still ships on the date.</p>
           <div class="hero-cta">
             <a href="#contact" class="btn btn-primary">Let's talk &#8594;</a>
+            <a href="/playbook/" class="btn btn-ghost">See the playbook</a>
           </div>
         </div>
         <div class="board-wrap">
@@ -535,12 +540,13 @@
         <span class="eyebrow">05 — Technical depth</span>
         <h2>Still hands-on with<br>the technology I lead.</h2>
       </div>
-      <p class="v-note">Three products I've designed and shipped end-to-end, so I lead engineering teams as a peer, not a passenger.</p>
+      <p class="v-note">Products I've designed and shipped end-to-end, so I lead engineering teams as a peer, not a passenger.</p>
     </div>
     <div class="vstrip">
       <div class="vcard reveal"><div class="vtop"><a class="vname" href="https://sightlinepm.com/" target="_blank" rel="noopener noreferrer">SightLinePM &#8599;</a><span class="vstat">MVP</span></div><p>Mid-market PMO intelligence, a live read on portfolio health, risk, and delivery for PMO leaders.</p></div>
       <div class="vcard reveal"><div class="vtop"><a class="vname" href="https://pensow.com/" target="_blank" rel="noopener noreferrer">Pensow &#8599;</a><span class="vstat">Live</span></div><p>AI document generation across 31 document types, built on Gemini 2.5 Flash.</p></div>
       <div class="vcard reveal"><div class="vtop"><a class="vname" href="https://scribemagician.com/" target="_blank" rel="noopener noreferrer">ScribeMagician &#8599;</a><span class="vstat">Live</span></div><p>AI meeting transcription that turns conversations into structured, searchable records.</p></div>
+      <div class="vcard reveal"><div class="vtop"><a class="vname" href="/playbook/">TPM AI Playbook &#8599;</a><span class="vstat patent">$39.99</span></div><p>The Enterprise TPM AI Playbook, 10 field-tested AI workflows for TPMs in regulated environments.</p></div>
     </div>
   </div>
 </section>
@@ -584,7 +590,7 @@
       <h2>Ready when you are.</h2>
       <p class="lede">If you need someone to take a complex, cross-functional program and turn it into a date you can defend in a board meeting, let's talk.</p>
       <div class="contact-links">
-        <a href="mailto:carsaralbertaddo@gmail.com" class="btn btn-primary">carsaralbertaddo@gmail.com</a>
+        <a href="mailto:carsaralbertaddo@gmail.com" class="btn btn-primary" id="emailBtn"><span id="emailBtnLabel">carsaralbertaddo@gmail.com</span></a>
         <a href="tel:+16122973387" class="btn btn-ghost">612 · 297 · 3387</a>
         <a href="https://www.linkedin.com/in/carsaraddo/" target="_blank" rel="noopener noreferrer" class="btn btn-ghost">LinkedIn &#8599;</a>
       </div>
@@ -633,6 +639,20 @@
     menu.querySelectorAll('a').forEach(function(a){ a.addEventListener('click', function(){ setMenu(false); }); });
     document.addEventListener('keydown', function(e){ if(e.key === 'Escape') setMenu(false); });
     window.addEventListener('resize', function(){ if(window.innerWidth > 780) setMenu(false); });
+  }
+
+  /* ---- contact email: also copy to clipboard, so users without a mail client still get the address ---- */
+  var emailBtn = document.getElementById('emailBtn');
+  if(emailBtn && navigator.clipboard){
+    emailBtn.addEventListener('click', function(){
+      navigator.clipboard.writeText('carsaralbertaddo@gmail.com').then(function(){
+        var lab = document.getElementById('emailBtnLabel');
+        if(!lab) return;
+        var orig = lab.textContent;
+        lab.textContent = 'Copied to clipboard ✓';
+        setTimeout(function(){ lab.textContent = orig; }, 2200);
+      }).catch(function(){});
+    });
   }
 
   var io = new IntersectionObserver(function(entries){
