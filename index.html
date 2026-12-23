@@ -600,7 +600,7 @@
       <h2>Ready when you are.</h2>
       <p class="lede">If you need someone to take a complex, cross-functional program and turn it into a date you can defend in a board meeting, let's talk. Résumé available on request.</p>
       <div class="contact-links">
-        <a href="mailto:carsaralbertaddo@gmail.com" class="btn btn-primary" id="emailBtn"><span id="emailBtnLabel">carsaralbertaddo@gmail.com</span></a>
+        <a href="mailto:carsaralbertaddo@gmail.com" class="btn btn-primary">carsaralbertaddo@gmail.com</a>
         <a href="tel:+16122973387" class="btn btn-ghost">612 · 297 · 3387</a>
         <a href="https://www.linkedin.com/in/carsaraddo/" target="_blank" rel="noopener noreferrer" class="btn btn-ghost">LinkedIn &#8599;</a>
       </div>
@@ -651,19 +651,6 @@
     window.addEventListener('resize', function(){ if(window.innerWidth > 780) setMenu(false); });
   }
 
-  /* ---- contact email: also copy to clipboard, so users without a mail client still get the address ---- */
-  var emailBtn = document.getElementById('emailBtn');
-  if(emailBtn && navigator.clipboard){
-    emailBtn.addEventListener('click', function(){
-      navigator.clipboard.writeText('carsaralbertaddo@gmail.com').then(function(){
-        var lab = document.getElementById('emailBtnLabel');
-        if(!lab) return;
-        var orig = lab.textContent;
-        lab.textContent = 'Copied to clipboard ✓';
-        setTimeout(function(){ lab.textContent = orig; }, 2200);
-      }).catch(function(){});
-    });
-  }
 
   var io = new IntersectionObserver(function(entries){
     entries.forEach(function(e){
