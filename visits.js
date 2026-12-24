@@ -1,0 +1,6 @@
+// Visitor counts with GoatCounter: no cookies, nothing personal stored. Counting starts once CODE holds the account's site code.
+(()=>{const CODE='';if(!CODE||!/carsar/.test(location.hostname))return;const site=location.hostname.replace(/^www\.|\.com$/g,''),q=[];
+window.goatcounter={path:p=>site+p};const send=n=>{const g=window.goatcounter;g&&g.count?g.count({path:n,title:n,event:true}):q.push(n)};window.visit=send;
+const s=document.createElement('script');s.async=true;s.src='https://gc.zgo.at/count.js';s.dataset.goatcounter=`https://${CODE}.goatcounter.com/count`;s.onload=()=>q.splice(0).forEach(send);document.head.appendChild(s);
+addEventListener('click',e=>{const a=e.target.closest('a');if(!a)return;const h=a.href;if(h.startsWith('mailto:'))send('email clicked');else if(h.startsWith('tel:'))send('phone clicked');else if(h.includes('linkedin.com'))send('linkedin clicked');else if(h.includes('lemonsqueezy'))send('buy playbook clicked')});
+const c=document.querySelector('#contact');if(c&&'IntersectionObserver'in window){const o=new IntersectionObserver(e=>{if(e.some(x=>x.isIntersecting)&&!document.documentElement.classList.contains('ask')){send('contact reached');o.disconnect()}},{threshold:.3});o.observe(c)}})();
