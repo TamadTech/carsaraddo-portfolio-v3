@@ -6,7 +6,7 @@
 <title>The Enterprise TPM AI Playbook, Carsar Addo</title>
 <meta name="description" content="Run complex programs with AI, without leaking data, losing stakeholder trust, or drowning in busywork. 10 field-tested workflows for TPMs in regulated environments." />
 <meta name="author" content="Carsar Addo" />
-<meta name="theme-color" content="#0F2233" />
+<meta name="theme-color" content="#07133D" />
 <meta name="robots" content="index, follow" />
 <meta property="og:type" content="product" />
 <meta property="og:url" content="https://carsaraddo.com/playbook/" />
@@ -15,7 +15,7 @@
 <meta property="og:description" content="Run complex programs with AI, without leaking data, losing stakeholder trust, or drowning in busywork. Built for TPMs in healthcare, finance, and regulated environments." />
 <meta name="twitter:card" content="summary" />
 <meta name="twitter:image" content="https://carsaraddo.com/carsar.jpg" />
-<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2032%2032'%3E%3Crect%20width='32'%20height='32'%20rx='7'%20fill='%230E6E78'/%3E%3Ctext%20x='16'%20y='23'%20font-family='Arial,sans-serif'%20font-size='19'%20font-weight='700'%20fill='white'%20text-anchor='middle'%3EC%3C/text%3E%3C/svg%3E" />
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2032%2032'%3E%3Crect%20width='32'%20height='32'%20rx='7'%20fill='%231546C4'/%3E%3Ctext%20x='16'%20y='23'%20font-family='Arial,sans-serif'%20font-size='19'%20font-weight='700'%20fill='white'%20text-anchor='middle'%3EC%3C/text%3E%3C/svg%3E" />
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=IBM+Plex+Sans:wght@300;400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
@@ -24,21 +24,21 @@
     --paper:#F4F6F9;
     --paper-2:#FFFFFF;
     --paper-3:#EAEFF4;
-    --ink:#0F2233;
-    --ink-2:#1B3447;
+    --ink:#0B1A4A;
+    --ink-2:#1B3079;
     --body:#42596C;
     --muted:#6B8093;
     --muted-2:#90A2B3;
     --line:#DBE3EC;
     --line-2:#C9D5E0;
-    --brand:#0E6E78;
-    --brand-deep:#0A535B;
-    --brand-tint:#E2F0F1;
+    --brand:#1F5CF0;
+    --brand-deep:#1546C4;
+    --brand-tint:#E2ECFF;
     --accent:#B5660F;
     --accent-bright:#D9821C;
     --accent-tint:#F7EAD4;
-    --dark:#0E1C2B;
-    --dark-2:#132233;
+    --dark:#07133D;
+    --dark-2:#0D2065;
     --max:1080px;
     --ease:cubic-bezier(.2,.7,.2,1);
     --sh-sm:0 1px 2px rgba(15,34,51,.05),0 4px 12px rgba(15,34,51,.05);
@@ -57,8 +57,8 @@
   a:focus-visible,button:focus-visible{outline:2px solid var(--brand);outline-offset:3px;border-radius:2px}
 
   /* ===== NAV ===== */
-  nav{position:fixed;top:0;left:0;right:0;z-index:50;display:flex;align-items:center;justify-content:space-between;padding:14px 28px;transition:all .4s var(--ease);background:rgba(14,28,43,.0)}
-  nav.docked{background:rgba(14,28,43,.92);backdrop-filter:blur(14px);border-bottom:1px solid rgba(255,255,255,.08)}
+  nav{position:fixed;top:0;left:0;right:0;z-index:50;display:flex;align-items:center;justify-content:space-between;padding:14px 28px;transition:all .4s var(--ease);background:rgba(7,19,61,.0)}
+  nav.docked{background:rgba(7,19,61,.92);backdrop-filter:blur(14px);border-bottom:1px solid rgba(255,255,255,.08)}
   .nav-brand{font-family:"Space Grotesk";font-weight:700;letter-spacing:-.02em;font-size:.92rem;color:#fff;display:flex;align-items:center;gap:8px;opacity:.9}
   .nav-brand .sep{opacity:.35;margin:0 4px}
   .nav-back{font-family:"IBM Plex Mono",monospace;font-size:.74rem;letter-spacing:.05em;border:1px solid rgba(255,255,255,.18);padding:7px 14px;border-radius:30px;color:rgba(255,255,255,.75);transition:all .3s var(--ease)}
@@ -68,8 +68,8 @@
   /* ===== HERO ===== */
   .hero{background:var(--dark);min-height:100vh;min-height:100svh;display:flex;align-items:center;position:relative;overflow:hidden;padding:120px 0 80px}
   .hero-bg{position:absolute;inset:0;pointer-events:none}
-  .hero-bg::before{content:"";position:absolute;inset:0;background:radial-gradient(ellipse 80% 60% at 60% 40%,rgba(14,110,120,.18) 0%,transparent 70%)}
-  .hero-bg::after{content:"";position:absolute;inset:0;background:radial-gradient(ellipse 50% 40% at 80% 80%,rgba(181,102,15,.1) 0%,transparent 70%)}
+  .hero-bg::before{content:"";position:absolute;inset:0;background:radial-gradient(ellipse 80% 60% at 60% 40%,rgba(44,107,234,.42) 0%,transparent 70%)}
+  .hero-bg::after{content:"";position:absolute;inset:0;background:radial-gradient(ellipse 50% 40% at 80% 80%,rgba(44,107,234,.22) 0%,transparent 70%)}
   .hero-grid{display:grid;grid-template-columns:1.1fr .85fr;gap:64px;align-items:center;position:relative;z-index:2}
   .hero-tag{display:inline-flex;align-items:center;gap:9px;font-family:"IBM Plex Mono",monospace;font-size:.7rem;letter-spacing:.16em;text-transform:uppercase;color:var(--accent-bright);border:1px solid rgba(217,130,28,.35);background:rgba(217,130,28,.1);padding:7px 14px;border-radius:30px;margin-bottom:26px}
   .hero-tag .dot{width:7px;height:7px;border-radius:50%;background:var(--accent-bright);animation:blink 1.7s infinite}
@@ -87,7 +87,7 @@
   .btn-ghost-light{border-color:rgba(255,255,255,.22);color:rgba(255,255,255,.8)}
   .btn-ghost-light:hover{border-color:rgba(255,255,255,.5);color:#fff}
   .hero-cover{position:relative}
-  .cover-card{background:linear-gradient(145deg,#0E2233 0%,#142E44 100%);border:1px solid rgba(255,255,255,.1);border-radius:18px;padding:36px 32px 32px;box-shadow:0 32px 80px rgba(0,0,0,.45)}
+  .cover-card{background:linear-gradient(145deg,#0D2065 0%,#1540AE 100%);border:1px solid rgba(255,255,255,.1);border-radius:18px;padding:36px 32px 32px;box-shadow:0 32px 80px rgba(0,0,0,.45)}
   .cover-eyebrow{font-family:"IBM Plex Mono",monospace;font-size:.64rem;letter-spacing:.2em;color:var(--accent-bright);text-transform:uppercase;margin-bottom:18px}
   .cover-title{font-family:"Space Grotesk",sans-serif;font-size:1.6rem;font-weight:700;line-height:1.05;color:#fff;letter-spacing:-.02em}
   .cover-title .ai-word{color:var(--accent-bright)}
@@ -200,7 +200,7 @@
 
   /* ===== CTA ===== */
   .cta-section{background:var(--dark);color:#fff;text-align:center;position:relative;overflow:hidden}
-  .cta-section::before{content:"";position:absolute;inset:0;background:radial-gradient(ellipse 70% 60% at 50% 50%,rgba(14,110,120,.2) 0%,transparent 70%);pointer-events:none}
+  .cta-section::before{content:"";position:absolute;inset:0;background:radial-gradient(ellipse 70% 60% at 50% 50%,rgba(44,107,234,.42) 0%,transparent 70%);pointer-events:none}
   .cta-inner{position:relative;z-index:2}
   .cta-section h2{font-size:clamp(2rem,5.5vw,3.6rem);color:#fff;line-height:1;margin-bottom:18px}
   .cta-section .sub{color:rgba(255,255,255,.6);max-width:480px;margin:0 auto 36px;font-size:1.04rem}
